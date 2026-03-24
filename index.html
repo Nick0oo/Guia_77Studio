@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>77 Studio - Guía de Preparación para Publicidad Digital</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: #f8f9fa;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 60px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+            border-bottom: 3px solid #1F4788;
+            padding-bottom: 40px;
+        }
+        .header h1 {
+            color: #1F4788;
+            font-size: 42px;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        .header h2 {
+            color: #2E5FA3;
+            font-size: 28px;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        .header p {
+            color: #999;
+            font-size: 18px;
+            font-style: italic;
+        }
+        h1 {
+            color: #1F4788;
+            font-size: 32px;
+            margin-top: 50px;
+            margin-bottom: 25px;
+            font-weight: 700;
+        }
+        h2 {
+            color: #2E5FA3;
+            font-size: 26px;
+            margin-top: 35px;
+            margin-bottom: 18px;
+            font-weight: 600;
+        }
+        h3 {
+            color: #2E5FA3;
+            font-size: 22px;
+            margin-top: 28px;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        p {
+            margin-bottom: 16px;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+        .intro-box {
+            background: #F0F4F8;
+            border-left: 5px solid #2E5FA3;
+            padding: 25px;
+            margin-bottom: 35px;
+            border-radius: 4px;
+            font-size: 18px;
+        }
+        .intro-box p {
+            margin-bottom: 12px;
+        }
+        .highlight {
+            font-weight: 700;
+            color: #1F4788;
+        }
+        .highlight-accent {
+            font-weight: 700;
+            color: #1F4788;
+        }
+        ul {
+            margin-left: 30px;
+            margin-bottom: 20px;
+        }
+        li {
+            margin-bottom: 12px;
+            font-size: 16px;
+        }
+        .error-box {
+            background: #FFF3CD;
+            border-left: 5px solid #FF6B6B;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 4px;
+        }
+        .error-box h3 {
+            color: #D63031;
+            margin-top: 0;
+        }
+        .symptom {
+            color: #D63031;
+            font-weight: 700;
+            margin-top: 12px;
+        }
+        .reality {
+            color: #D63031;
+            font-weight: 700;
+            margin-top: 10px;
+        }
+        .stage-box {
+            background: #E8F4F8;
+            border-left: 5px solid #2E5FA3;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 4px;
+        }
+        .stage-label {
+            font-weight: 700;
+            color: #2E5FA3;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #1F4788 0%, #2E5FA3 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 8px;
+            margin: 40px 0;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(31, 71, 136, 0.2);
+        }
+        .cta-box h3 {
+            color: white;
+            margin-top: 0;
+        }
+        .cta-box p {
+            color: #E8F4F8;
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+        .checklist {
+            background: #F0F4F8;
+            padding: 30px;
+            border-radius: 8px;
+            margin: 25px 0;
+        }
+        .checklist ul {
+            margin-left: 25px;
+        }
+        .checklist li {
+            list-style: none;
+            margin-bottom: 14px;
+            padding-left: 30px;
+            position: relative;
+            font-size: 16px;
+        }
+        .checklist li:before {
+            content: "☐ ";
+            position: absolute;
+            left: 0;
+            color: #2E5FA3;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        .numbered-list {
+            counter-reset: counter;
+            list-style: none;
+            margin-left: 0;
+        }
+        .numbered-list li {
+            counter-increment: counter;
+            margin-left: 40px;
+            margin-bottom: 14px;
+            position: relative;
+            padding-left: 30px;
+        }
+        .numbered-list li:before {
+            content: counter(counter) ". ";
+            position: absolute;
+            left: 0;
+            font-weight: 700;
+            color: #2E5FA3;
+        }
+        .divider {
+            border-top: 2px solid #2E5FA3;
+            margin: 40px 0;
+            padding-top: 40px;
+            text-align: center;
+        }
+        .divider-text {
+            font-style: italic;
+            color: #2E5FA3;
+            font-weight: 600;
+            font-size: 18px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 60px;
+            border-top: 2px solid #CCCCCC;
+            padding-top: 40px;
+        }
+        .footer-brand {
+            font-size: 28px;
+            font-weight: 700;
+            color: #1F4788;
+            margin-bottom: 10px;
+        }
+        .footer-tagline {
+            color: #999;
+            font-size: 16px;
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+        .footer-cta {
+            color: #2E5FA3;
+            font-size: 16px;
+            font-weight: 600;
+        }
+        .stat {
+            font-weight: 700;
+            color: #1F4788;
+        }
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>LA GUÍA COMPLETA</h1>
+            <h2>Cómo Preparar Tu Negocio Antes de Invertir en Publicidad Digital</h2>
+            <p>77 Studio</p>
+        </div>
+
+        <!-- Intro -->
+        <h1>¿Por qué estás aquí?</h1>
+        <div class="intro-box">
+            <p><strong>No siempre es el momento correcto para invertir en publicidad digital. Y está bien.</strong></p>
+            <p>Si llegaste a esta guía, es probable que nuestro agente de IA haya identificado que tu negocio aún no está listo para trabajar con nosotros como agencia.</p>
+            <p style="margin-bottom: 0;"><strong style="color: #1F4788;">Pero eso no significa que no puedas crecer. Solo significa que necesitas estructurarte primero.</strong></p>
+        </div>
+
+        <!-- El Problema -->
+        <h1>El Problema: Publicidad Sin Estructura</h1>
+        <p><span class="highlight">La verdad incómoda: 90% de los negocios que fallan con publicidad digital no tienen un problema de marketing. Tienen un problema de operación.</span></p>
+        <p>Invertir dinero en publicidad sin antes estructurar tu negocio es como intentar viajar 100 km/h en un carro sin ruedas.</p>
+
+        <h2>La publicidad no soluciona problemas de negocio.</h2>
+        <p style="font-size: 18px; margin-top: 0;"><span class="highlight">La publicidad <u>acelera</u> lo que ya funciona.</span></p>
+
+        <!-- Los 5 Errores -->
+        <h1>Los 5 Errores Más Comunes</h1>
+
+        <div class="error-box">
+            <h3>❌ Error #1: Pensar que la publicidad "salva" el negocio</h3>
+            <p class="symptom">El síntoma:</p>
+            <p>"Mi negocio no crece. Voy a invertir en publicidad digital".</p>
+            <p class="reality">La realidad:</p>
+            <p><span class="highlight">Si tu negocio no crece sin publicidad, tampoco crecerá con publicidad.</span></p>
+            <p>Primero necesitas: validar tu producto, entender quién lo quiere comprar, tener un proceso de ventas. La publicidad viene después.</p>
+        </div>
+
+        <div class="error-box">
+            <h3>❌ Error #2: No responder rápido a los clientes</h3>
+            <p class="symptom">El síntoma:</p>
+            <p>Esperas horas o días para responder mensajes de clientes potenciales.</p>
+            <p><span class="stat">Los estudios demuestran que las empresas que responden en menos de 5 minutos tienen 100x más posibilidades de convertir un lead.</span> Si no puedes responder rápido, la publicidad solo te costará dinero.</p>
+        </div>
+
+        <div class="error-box">
+            <h3>❌ Error #3: No tener un proceso de ventas claro</h3>
+            <p class="symptom">El síntoma:</p>
+            <p>Cada cliente potencial es una "aventura". No sabes qué preguntarle, cómo presentar tu oferta, o cómo cerrar.</p>
+            <p>Un proceso de ventas claro te permite convertir más clientes con el mismo presupuesto. Sin él, pierdes dinero en publicidad que no se convierte.</p>
+        </div>
+
+        <div class="error-box">
+            <h3>❌ Error #4: Presupuesto muy pequeño</h3>
+            <p class="symptom">El síntoma:</p>
+            <p>"Voy a invertir $50 USD al mes en publicidad".</p>
+            <p>La publicidad digital requiere escala. Con presupuestos muy pequeños, nunca tienes suficientes datos para optimizar. Es como intentar aprender a conducir en un viaje de 100 km.</p>
+        </div>
+
+        <div class="error-box">
+            <h3>❌ Error #5: No hacer seguimiento</h3>
+            <p class="symptom">El síntoma:</p>
+            <p>Alguien muestra interés una vez y nunca más lo contactas.</p>
+            <p><span class="stat">El 90% de las ventas ocurren después del quinto contacto.</span> Si no haces seguimiento, dejas dinero en la mesa.</p>
+        </div>
+
+        <!-- Checklist -->
+        <h1>El Checklist: ¿Estás Listo para Publicidad?</h1>
+        <p><span class="highlight">Antes de invertir en publicidad digital, responde estas preguntas:</span></p>
+
+        <div class="checklist">
+            <ul>
+                <li>¿Ya he vendido mi producto o servicio al menos 5 veces?</li>
+                <li>¿Sé exactamente quién es mi cliente ideal?</li>
+                <li>¿Tengo un precio claro y competitivo?</li>
+                <li>¿Puedo responder mensajes en menos de 2 horas?</li>
+                <li>¿Tengo WhatsApp, Instagram o Facebook activos?</li>
+                <li>¿Tengo un sitio web o una landing page?</li>
+                <li>¿Tengo un presupuesto mínimo de $500 USD mensuales?</li>
+                <li>¿Tengo tiempo para hacer seguimiento a leads?</li>
+            </ul>
+        </div>
+
+        <p><span class="highlight">¿Respondiste "no" a 3 o más preguntas?</span></p>
+        <p>Entonces estás en el lugar correcto. Esta guía te mostrará qué necesitas hacer primero.</p>
+
+        <!-- Las 3 Etapas -->
+        <h1>Las 3 Etapas de Crecimiento</h1>
+
+        <div class="stage-box">
+            <div class="stage-label">📊 Etapa 1: Validación</div>
+            <p><strong>¿Qué estás haciendo?</strong> Probando si tu producto realmente funciona.</p>
+            <p>Aquí es donde consigues tus primeros 10-20 clientes. Habla con ellos, aprende de sus problemas, ajusta tu producto. <strong>La publicidad NO es para esta etapa.</strong></p>
+        </div>
+
+        <div class="stage-box">
+            <div class="stage-label">⚙️ Etapa 2: Organización</div>
+            <p><strong>¿Qué estás haciendo?</strong> Creando estructura y procesos.</p>
+            <p>Ya vendes, pero de forma caótica. Necesitas: un proceso de ventas claro, un equipo que responda rápido, un sitio web profesional, un sistema de seguimiento. <strong>La publicidad aún NO es para esta etapa.</strong></p>
+        </div>
+
+        <div class="stage-box">
+            <div class="stage-label">🚀 Etapa 3: Escalamiento</div>
+            <p><strong>¿Qué estás haciendo?</strong> Creciendo de forma acelerada.</p>
+            <p><span class="highlight">Aquí es donde la publicidad digital cobra sentido.</span> Tienes un negocio que funciona, procesos que funcionan, y quieres crecer más rápido. La publicidad es la herramienta perfecta.</p>
+        </div>
+
+        <div class="divider">
+            <p class="divider-text">¿En qué etapa estás tú?</p>
+        </div>
+
+        <!-- Plan de Acción -->
+        <h1>Tu Plan de Acción</h1>
+
+        <h2>Si estás en Etapa 1 (Validación)</h2>
+        <ol class="numbered-list">
+            <li>Vende a 10-20 clientes directamente (sin publicidad).</li>
+            <li>Aprende qué les importa, cuál es su problema real.</li>
+            <li>Ajusta tu producto basado en el feedback.</li>
+            <li>Una vez que tengas un patrón claro de ventas, pasa a Etapa 2.</li>
+        </ol>
+
+        <h2>Si estás en Etapa 2 (Organización)</h2>
+        <ol class="numbered-list">
+            <li>Documenta tu proceso de ventas (qué preguntas haces, cómo cierras).</li>
+            <li>Asegúrate de responder en menos de 2 horas.</li>
+            <li>Crea un sistema de seguimiento para leads (CRM, Notion, o una hoja de cálculo).</li>
+            <li>Prepara un sitio web o landing page que explique claramente qué haces.</li>
+            <li>Mide cuántos leads conviertes actualmente (sin publicidad).</li>
+            <li>Una vez que estos números sean sólidos, estás listo para Etapa 3.</li>
+        </ol>
+
+        <h2>Si estás en Etapa 3 (Escalamiento)</h2>
+        <p><span class="highlight">Entonces es el momento de hablar con nosotros.</span></p>
+        <p>En 77 Studio, trabajamos con negocios que ya saben cómo vender y quieren crecer de forma estructurada.</p>
+
+        <!-- CTA Principal -->
+        <div class="cta-box">
+            <h3>Próximos Pasos</h3>
+            <p>¿Ya pasaste Etapa 1 y Etapa 2?</p>
+            <p>Cuando sientas que estás listo para escalar, vuelve a contactarnos. Estaremos aquí.</p>
+        </div>
+
+        <!-- Recursos -->
+        <h1>Recursos Gratuitos Que Puedes Usar Ahora</h1>
+        <ul>
+            <li><strong>Google Forms</strong> para hacer encuestas a clientes potenciales.</li>
+            <li><strong>Notion o un archivo Excel</strong> para rastrear tus leads.</li>
+            <li><strong>Canva</strong> para crear gráficos profesionales para tus redes.</li>
+            <li><strong>ChatGPT</strong> para ayudarte a mejorar tus mensajes de ventas.</li>
+            <li><strong>YouTube</strong>: busca tutoriales sobre "ventas B2B" o "ventas B2C" en tu industria.</li>
+        </ul>
+
+        <!-- Footer -->
+        <div class="footer">
+            <div class="footer-brand">77 Studio</div>
+            <div class="footer-tagline">Agencia de Marketing Digital & Crecimiento</div>
+            <div class="footer-cta">Cuando estés listo para crecer, estaremos aquí.</div>
+        </div>
+    </div>
+</body>
+</html>
